@@ -1,13 +1,25 @@
 Welcome to the comeonin wiki. On this page, we will provide useful links to the information contained in the documentation.
 
-## Bruce Schneier
+### Bruce Schneier
 
 * [Choosing secure passwords](https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html)
 * [Writing down passwords](https://www.schneier.com/blog/archives/2005/06/write_down_your.html)
 
-## NIST
+### NIST
 
 * [Enterprise password management](http://csrc.nist.gov/publications/drafts/800-118/draft-sp800-118.pdf)
 * [Password-based key derivation](http://csrc.nist.gov/publications/nistpubs/800-132/nist-sp800-132.pdf)
 * [Electronic authentication guideline](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
+
+### Password strength
+
+* [Measuring password strength](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6234434)
+* [Password memorability and security](http://homepages.cs.ncl.ac.uk/jeff.yan/jyan_ieee_pwd.pdf)
+* [Testing password creation policies](https://web.cs.wpi.edu/~cshue/cs4404/papers/passwords_revealed-weir.pdf)
+
+### User attitudes / compliance
+
+* [User attitudes to password policies](http://users.ece.cmu.edu/~mmazurek/papers/soups2010-passwords.pdf)
+* [Unusable password policies](http://discovery.ucl.ac.uk/102754/1/Sasse_Inglesant_CHIfinalfinal.pdf)
+
 
