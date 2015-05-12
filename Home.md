@@ -1,11 +1,15 @@
-Welcome to the comeonin wiki. On this page, we will provide useful links to the information contained in the documentation.
+Welcome to the comeonin wiki. On this page, we provide useful links to the information contained in the documentation.
 
-### Bruce Schneier
+### Bcrypt
 
-* [Choosing secure passwords](https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html)
-* [Writing down passwords](https://www.schneier.com/blog/archives/2005/06/write_down_your.html)
+[A future-adaptable password scheme](https://www.usenix.org/legacy/event/usenix99/provos/provos.pdf)
 
-### NIST
+### Pbkdf2
+
+[Pbkdf2](http://en.wikipedia.org/wiki/PBKDF2)
+[Key stretching](http://en.wikipedia.org/wiki/Key_stretching)
+
+### NIST recommendations
 
 * [Enterprise password management](http://csrc.nist.gov/publications/drafts/800-118/draft-sp800-118.pdf)
 * [Password-based key derivation](http://csrc.nist.gov/publications/nistpubs/800-132/nist-sp800-132.pdf)
@@ -13,6 +17,8 @@ Welcome to the comeonin wiki. On this page, we will provide useful links to the 
 
 ### Password strength
 
+* [Choosing secure passwords](https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html)
+* [Writing down passwords](https://www.schneier.com/blog/archives/2005/06/write_down_your.html)
 * [Measuring password strength](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6234434)
 * [Password memorability and security](http://homepages.cs.ncl.ac.uk/jeff.yan/jyan_ieee_pwd.pdf)
 * [Testing password creation policies](https://web.cs.wpi.edu/~cshue/cs4404/papers/passwords_revealed-weir.pdf)
