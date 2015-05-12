@@ -2,12 +2,12 @@ Welcome to the comeonin wiki. On this page, we provide useful links to the infor
 
 ### Bcrypt
 
-[A future-adaptable password scheme](https://www.usenix.org/legacy/event/usenix99/provos/provos.pdf)
+* [A future-adaptable password scheme](https://www.usenix.org/legacy/event/usenix99/provos/provos.pdf)
 
 ### Pbkdf2
 
-[Pbkdf2](http://en.wikipedia.org/wiki/PBKDF2)
-[Key stretching](http://en.wikipedia.org/wiki/Key_stretching)
+* [Pbkdf2](http://en.wikipedia.org/wiki/PBKDF2)
+* [Key stretching](http://en.wikipedia.org/wiki/Key_stretching)
 
 ### NIST recommendations
 
