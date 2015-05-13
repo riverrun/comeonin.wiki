@@ -27,5 +27,5 @@ Welcome to the comeonin wiki. On this page, we provide useful links to the infor
 
 * [User attitudes to password policies](http://users.ece.cmu.edu/~mmazurek/papers/soups2010-passwords.pdf)
 * [Unusable password policies](http://discovery.ucl.ac.uk/102754/1/Sasse_Inglesant_CHIfinalfinal.pdf)
-
+* [What users know and what they actually do](http://usabilitynews.org/password-security-what-users-know-and-what-they-actually-do/)
 
