@@ -24,6 +24,10 @@ Welcome to the comeonin wiki. On this page, we provide useful links to the infor
 * [Testing password creation policies](https://web.cs.wpi.edu/~cshue/cs4404/papers/passwords_revealed-weir.pdf)
 * [Passwords strength: characters vs. words](http://blog.webernetz.net/2013/07/30/password-strengthentropy-characters-vs-words/)
 
+### Changing passwords
+
+[Security and password expiration](https://www.cs.unc.edu/~reiter/papers/2010/CCS.pdf)
+
 ### User attitudes / compliance
 
 * [User attitudes to password policies](http://users.ece.cmu.edu/~mmazurek/papers/soups2010-passwords.pdf)
