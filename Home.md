@@ -22,6 +22,7 @@ Welcome to the comeonin wiki. On this page, we provide useful links to the infor
 * [Measuring password strength](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6234434)
 * [Password memorability and security](http://homepages.cs.ncl.ac.uk/jeff.yan/jyan_ieee_pwd.pdf)
 * [Testing password creation policies](https://web.cs.wpi.edu/~cshue/cs4404/papers/passwords_revealed-weir.pdf)
+* [Passwords strength: characters vs. words](http://blog.webernetz.net/2013/07/30/password-strengthentropy-characters-vs-words/)
 
 ### User attitudes / compliance
 
