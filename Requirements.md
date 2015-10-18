@@ -22,6 +22,6 @@ If you are using `El Capitan`, you also need to deactivate the new rootless mode
 ## Windows
 
 One option is to install a recent version of Visual Studio (the free Community edition will be enough for this task). Then try running `mix deps.compile comeonin` from the `Developer Command Prompt`.
+If you are using 64-bit erlang, you might need to run the command `vcvarsall.bat amd64` in the Visual Studio {version}\VC directory before running `mix deps.compile`. See: https://msdn.microsoft.com/en-us/library/x4d2c09s.aspx for more details.
 
-If you are using 64-bit erlang, you might need to run the command `vcvarsall.bat amd64` before running `mix deps.compile`. Further information can be found at (https://msdn.microsoft.com/en-us/library/x4d2c09s.aspx).
-
+If you are using Visual Studio 2015, you need to install the C++ build tools before running the `vcvarsall.bat amd64`. Do this by going to "Create New Project" and select "C++" to prompt to install the required dependencies. See: https://msdn.microsoft.com/en-us/library/60k1461a.aspx for more details.
