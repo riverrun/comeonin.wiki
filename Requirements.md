@@ -21,7 +21,15 @@ If you are using `El Capitan`, you also need to deactivate the new rootless mode
 
 ## Windows
 
-One option is to install a recent version of Visual Studio (the free Community edition will be enough for this task). Then try running `mix deps.compile comeonin` from the `Developer Command Prompt`.
-If you are using 64-bit erlang, you might need to run the command `vcvarsall.bat amd64` in the Visual Studio {version}\VC directory before running `mix deps.compile`. See: https://msdn.microsoft.com/en-us/library/x4d2c09s.aspx for more details.
+Instructions for compiling on Windows 10:
 
-If you are using Visual Studio 2015, you need to install the C++ build tools before running the `vcvarsall.bat amd64`. Do this by going to "Create New Project" and select "C++" to prompt to install the required dependencies. See: https://msdn.microsoft.com/en-us/library/60k1461a.aspx for more details.
+* Install VS (Community Ed. is fine)
+* Go to File > New > Project
+* Choose C++, it will prompt to install the module. Close VS
+* Go to search > "Developer Command Prompt for VS2015"
+* cd to the VC directory, run vcvarsall.bat amd64 -- this must be run every time you try to compile comeonin
+* cd over to your project, mix deps.get, mix deps.compile
+
+See: https://msdn.microsoft.com/en-us/library/x4d2c09s.aspx for more details about enabling a 64-bit build.
+
+See: https://msdn.microsoft.com/en-us/library/60k1461a.aspx for more details about C / C++ support in Visual Studio 2015.
