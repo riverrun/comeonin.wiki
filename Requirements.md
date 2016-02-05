@@ -23,7 +23,7 @@ If you are using `El Capitan`, you also need to deactivate the new rootless mode
 
 Instructions for compiling on Windows 10:
 
-* Install VS (Community Ed. is fine)
+* Install Visual Studio (Community Ed. is fine)
 * Go to File > New > Project
 * Choose C++, it will prompt to install the module. Close VS
 * Go to search > "Developer Command Prompt for VS2015"
