@@ -25,10 +25,11 @@ Instructions for compiling on Windows 10:
 
 * Install Visual Studio (Community Ed. is fine)
 * Go to File > New > Project
-* Choose C++, it will prompt to install the module. Close VS
+* Choose C++, it will prompt to install the module.
+* Close and restart Visual Studio.
 * Go to search > "Developer Command Prompt for VS2015"
-* cd to the VC directory, run vcvarsall.bat amd64 -- this must be run every time you try to compile comeonin
-* cd over to your project, mix deps.get, mix deps.compile
+* cd to the VC directory, run `vcvarsall.bat amd64` -- this must be run every time you try to compile comeonin
+* cd over to your project and run `mix deps.get`, and then `mix deps.compile`.
 
 See: https://msdn.microsoft.com/en-us/library/x4d2c09s.aspx for more details about enabling a 64-bit build.
 
