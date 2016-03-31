@@ -1,4 +1,4 @@
-Elixir version 1.0 or later and Erlang/OTP version 17.0 or later.
+Elixir version 1.2 or later and Erlang/OTP version 18.0 or later.
 
 You also need to have a C compiler, such as gcc, installed. For more information about installing the C dependencies, please read the directions below for the operating system you are using.
 
@@ -21,16 +21,28 @@ If you are using `El Capitan`, you also need to deactivate the new rootless mode
 
 ## Windows
 
-Instructions for compiling on Windows 10:
+There are two options, both of which use Visual Studio.
 
-* Install Visual Studio (Community Ed. is fine)
-* Go to File > New > Project
+The first, and most straightforward, option:
+
+* Install a recent version of Visual Studio (you can download the community edition for free). When you install Visual Studio, make sure you also install the C / C++ tools.
+* After installing VS, look in the `Program Files (x86)` folder and search for `Microsoft Visual Studio`. Note down the full path of the folder with the highest version number.
+* Open the `run` command and type in the following command (make sure that the path and version number are correct):
+
+    ```cmd /K "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" amd64```
+
+* This should open up a command prompt with the necessary environment variables set, and from which you will be able to run the commands `mix compile`, `mix deps.compile` and `mix test`.
+* Once you know that the above command works, you can create a shortcut for it so that it is easy to open in the future.
+
+This second option is if you want to develop in Visual Studio:
+
+* After installing Visual Studio, go to File > New > Project.
 * Choose C++, it will prompt to install the module.
 * Close and restart Visual Studio.
-* Go to search > "Developer Command Prompt for VS2015"
-* cd to the VC directory, run `vcvarsall.bat amd64` -- this must be run every time you try to compile comeonin
-* cd over to your project and run `mix deps.get`, and then `mix deps.compile`.
+* Go to search > "Developer Command Prompt for VS2015".
+* cd to the VC directory, run `vcvarsall.bat amd64` -- this must be run every time you open a new Command Prompt.
+* cd to your project and run `mix deps.get`, and then `mix deps.compile`.
 
-See: https://msdn.microsoft.com/en-us/library/x4d2c09s.aspx for more details about enabling a 64-bit build.
+See: https://msdn.microsoft.com/en-us/library/f2ccy3wt.aspx for more details about setting the environment variables.
 
 See: https://msdn.microsoft.com/en-us/library/60k1461a.aspx for more details about C / C++ support in Visual Studio 2015.
