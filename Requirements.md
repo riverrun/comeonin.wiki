@@ -4,11 +4,23 @@ You also need to have a C compiler, such as gcc, installed. For more information
 
 ## Linux
 
+You will need to install the C compiler and development tools. It is easier to install these tools as a group, but if you want to install them individually, you will need to install `gcc`, `make` and `glibc` (`libc6-dev` on Ubuntu / Debian).
+
 ### Ubuntu / Debian
 
 We recommend downloading Erlang from [erlang solutions](https://www.erlang-solutions.com/downloads/download-erlang-otp), as the version of Erlang in the Ubuntu repositories is usually quite old.
 
-Make sure you have the `build-essential` package installed. Also `erlang-dev` may be needed if you have installed Erlang from the Ubuntu repositories.
+If you install Erlang from the Ubuntu repositories, you will need to install `erlang-dev` as well.
+
+To install the C compilation tools:
+
+    sudo apt-get install build-essential
+
+### Fedora
+
+To install the C compilation tools:
+
+    dnf group install 'Development Tools'
 
 ## Mac OS X
 
