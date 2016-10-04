@@ -33,7 +33,25 @@ If you are using `El Capitan`, you also need to deactivate the new rootless mode
 
 ## Windows
 
-There are two options, both of which use Visual Studio.
+The easiest option is to install a recent version of
+[Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools)
+either manually or using [Chocolatey](https://chocolatey.org/) -
+`choco install VisualCppBuildTools`.
+
+After installing Visual C++ Build Tools, look in the `Program Files (x86)`
+folder and search for `Microsoft Visual Studio`. Note down the full path
+of the folder with the highest version number.
+
+Open the `run` command and type in the following command (make sure that
+the path and version number are correct):
+
+    ```cmd /K "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" amd64```
+
+This should open up a command prompt with the necessary environment variables set,
+and from which you will be able to run the commands `mix compile`, `mix deps.compile`
+and `mix test`.
+
+If the above method does not work, there are two other options, both of which use Visual Studio.
 
 The first, and most straightforward, option:
 
