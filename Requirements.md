@@ -50,7 +50,7 @@ the path and version number are correct):
 This should open up a command prompt with the necessary environment variables set,
 and from which you will be able to run the commands `mix compile`, `mix deps.compile`
 and `mix test`. Note that the last argument on command above, i.e. "amd64" is required even if 
-you computer is Intel-based.
+your computer is Intel-based.
 
 If the above method does not work, there are two other options, both of which use Visual Studio.
 
