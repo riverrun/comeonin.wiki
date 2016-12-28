@@ -1,4 +1,10 @@
-Welcome to the comeonin wiki. On this page, we provide useful links to the information contained in the documentation.
+Welcome to the Comeonin wiki.
+
+On this page, we provide useful links to password-related information. Most of this information
+is already in the documentation, but these links contain the sources of this information, which
+might be useful if you want to study any of these matters further.
+
+For information about Argon2, see [this page](https://github.com/riverrun/comeonin/wiki/Argon2).
 
 ### Bcrypt
 
@@ -11,6 +17,7 @@ Welcome to the comeonin wiki. On this page, we provide useful links to the infor
 
 ### NIST recommendations
 
+* [Digital authentication guideline - DRAFT](https://pages.nist.gov/800-63-3/sp800-63b.html)
 * [Electronic authentication guideline](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
 
 ### Password strength
