@@ -74,6 +74,9 @@ This second option is if you want to develop in Visual Studio:
 * cd to the VC directory, run `vcvarsall.bat amd64` -- this must be run every time you open a new Command Prompt.
 * cd to your project and run `mix deps.get`, and then `mix deps.compile`.
 
+If you still have problems building Comeonin, see [this page](https://github.com/riverrun/comeonin/issues/68)
+for other possible solutions.
+
 See: https://msdn.microsoft.com/en-us/library/f2ccy3wt.aspx for more details about setting the environment variables.
 
 See: https://msdn.microsoft.com/en-us/library/60k1461a.aspx for more details about C / C++ support in Visual Studio 2015.
