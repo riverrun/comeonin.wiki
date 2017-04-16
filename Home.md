@@ -13,6 +13,13 @@ Welcome to the Comeonin wiki.
 See the [requirements page](https://github.com/riverrun/comeonin/wiki/Requirements)
 for more information.
 
+### Build errors after upgrading Elixir / Erlang
+
+After upgrading the Elixir / Erlang version, you may need to rebuild the Bcrypt shared object file.
+To do so, run the following command (on Linux or Mac OS X):
+
+    (cd deps/comeonin && make clean && make)
+
 ### Docker
 
 You need to build the comeonin app inside the docker image.
