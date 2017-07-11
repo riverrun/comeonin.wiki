@@ -31,6 +31,8 @@ If you are using `El Capitan`, you also need to deactivate the new rootless mode
     sudo nvram boot-args="rootless=0"; osascript -e 'tell app "loginwindow" to «event aevtrrst»'
     sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
 
+If, when compiling Comeonin, you get an error which ends with `/bin/sh -- no such file or directory`, it means that the compiler cannot find the default shell. This might be due to the default shell not being set, but it might also be due to a problem with the `bash_profile`, or `zsh_profile` file see [this issue](https://github.com/riverrun/comeonin/issues/109) for details.
+
 ## Windows
 
 The easiest option is to install a recent version of
