@@ -1,6 +1,8 @@
-Elixir version 1.2 or later and Erlang/OTP version 18.0 or later.
+Elixir version 1.4 or later and Erlang/OTP version 18.0 or later.
 
 You also need to have a C compiler, such as gcc, installed. For more information about installing the C dependencies, please read the directions below for the operating system you are using.
+
+If you want to use Argon2, you will need to have a version of Erlang that supports dirty schedulers. This is available by default in Erlang 20.
 
 ## Linux
 
