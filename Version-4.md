@@ -1,4 +1,4 @@
-There are quite a few changes coming in version 4 of Comeonin. The main changes are that all
+There have been quite a few changes in version 4 of Comeonin. The main changes are that all
 of the algorithms are now optional dependencies, there is now support for Argon2, and there are
 also a few additional higher-level functions, which are intended to simplify the password checking / adding password hash code.
 
