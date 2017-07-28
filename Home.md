@@ -25,7 +25,7 @@ of your `mix.exs` file, as in the following example.
 
       defp deps do
         [
-          {:comeonin, "~> 4.0-rc"},
+          {:comeonin, "~> 4.0"},
           {:argon2_elixir, "~> 1.2"},
         ]
       end
