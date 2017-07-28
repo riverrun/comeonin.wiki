@@ -6,6 +6,7 @@ Changelog for version 4
 
 * Enhancements
     * Added support for Argon2 (as an optional dependency -- argon2_elixir)
+        * Argon2 is the winner of the 2015 [Password Hashing Competition](https://password-hashing.net/)
     * Added higher-level helper functions to each algorithm's module
         * These functions accept / return maps and should reduce code use when adding password hashes / checking passwords
     * Improved the statistics function in each module -- report
