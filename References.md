@@ -2,7 +2,10 @@ On this page, we provide useful links to password-related information. Most of t
 is already in the documentation, but these links contain the sources of this information, which
 might be useful if you want to study any of these matters further.
 
-For information about Argon2, see [this page](https://github.com/riverrun/comeonin/wiki/Argon2).
+### Argon2
+
+* [Password Hashing Competition](https://password-hashing.net/)
+* [Argon2 reference implementation](https://github.com/P-H-C/phc-winner-argon2)
 
 ### Bcrypt
 
