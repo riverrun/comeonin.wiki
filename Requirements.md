@@ -49,7 +49,7 @@ of the folder with the highest version number.
 Open the `run` command and type in the following command (make sure that
 the path and version number are correct):
 
-    ```cmd /K "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" amd64```
+```cmd /K "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" amd64```
 
 This should open up a command prompt with the necessary environment variables set,
 and from which you will be able to run the commands `mix compile`, `mix deps.compile`
