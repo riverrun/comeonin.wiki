@@ -30,6 +30,9 @@ and David Mazières. Bcrypt is an adaptive function, which means that it can
 be configured to remain slow and resistant to brute-force attacks even as
 computational power increases.
 
+Bcrypt has no known vulnerabilities and has been widely tested for over 15 years.
+However, as it has a low memory use, it is susceptible to GPU cracking attacks.
+
 ### Bcrypt versions
 
 This version of Bcrypt is based on the OpenBSD version, and it supports the
@@ -42,12 +45,13 @@ and then use them with Comeonin / Bcrypt_elixir. More information can be found
 
 ## Pbkdf2
 
-Pbkdf2 is a password-based key derivation function
-that uses a password, a variable-length salt and an iteration
-count and applies a pseudorandom function to these to
-produce a key.
+Pbkdf2 is a password-based key derivation function that uses a password, a variable-length
+salt and an iteration count and applies a pseudorandom function to these to produce a key.
 
-The original implementation used SHA-1 as the pseudorandom function,
+Pbkdf2 has no known vulnerabilities and has been widely tested for over 15 years.
+However, like Bcrypt, as it has a low memory use, it is susceptible to GPU cracking attacks.
+
+The original implementation of Pbkdf2 used SHA-1 as the pseudorandom function,
 but this version uses HMAC-SHA-512, the default, or HMAC-SHA-256.
 
 ### Pbkdf2 output format
