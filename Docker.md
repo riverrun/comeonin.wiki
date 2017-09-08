@@ -1,10 +1,11 @@
 
 ## Using Comeonin with Docker
 
-You need to build the comeonin app inside the docker image.
-To do this, add the following line to the docker file:
+If you are using argon2_elixir or bcrypt_elixir, you need to build these dependencies
+inside the docker image. To do this, add the following line to the docker file
+(replace `argon2_elixir` with `bcrypt_elixir` if you are using bcrypt):
 
-    RUN cd deps/comeonin && make clean && make
+    RUN cd deps/argon2_elixir && make clean && make
 
 You might also need to add the `_build` and `deps` directories to your `.dockerignore` file.
 
