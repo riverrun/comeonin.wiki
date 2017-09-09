@@ -11,9 +11,9 @@ First, you need to decide which algorithm to use (see the
 `Choosing an algorithm` section for more information about
 each algorithm):
 
-    * Argon2 - [argon2_elixir](https://github.com/riverrun/argon2_elixir)
-    * Bcrypt - [bcrypt_elixir](https://github.com/riverrun/bcrypt_elixir)
-    * Pbkdf2 - [pbkdf2_elixir](https://github.com/riverrun/pbkdf2_elixir)
+* Argon2 - [argon2_elixir](https://github.com/riverrun/argon2_elixir)
+* Bcrypt - [bcrypt_elixir](https://github.com/riverrun/bcrypt_elixir)
+* Pbkdf2 - [pbkdf2_elixir](https://github.com/riverrun/pbkdf2_elixir)
 
 If you choose Argon2 or Bcrypt, you will need to have a C compiler
 installed. Argon2 also requires dirty scheduler support, which is
@@ -34,12 +34,12 @@ of your `mix.exs` file, as in the following example.
 
 Each module offers the following functions (the first two are new to version 4):
 
-    * add_hash - hash a password and return it in a map with the password set to nil
-    * check_pass - check a password by comparing it with the stored hash, which is in a map
-    * hashpwsalt - hash a password, using a randomly generated salt
-    * checkpw - check a password by comparing it with the stored hash
-    * dummy_checkpw - perform a dummy check to make user enumeration more difficult
-    * report - print out a report of the hashing algorithm, to help with configuration
+* add_hash - hash a password and return it in a map with the password set to nil
+* check_pass - check a password by comparing it with the stored hash, which is in a map
+* hashpwsalt - hash a password, using a randomly generated salt
+* checkpw - check a password by comparing it with the stored hash
+* dummy_checkpw - perform a dummy check to make user enumeration more difficult
+* report - print out a report of the hashing algorithm, to help with configuration
 
 For a lower-level API, you could also use the hashing dependency directly, without installing Comeonin.
 
@@ -50,10 +50,13 @@ for more information.
 
 ### Build errors after upgrading Elixir / Erlang
 
-After upgrading the Elixir / Erlang version, you may need to rebuild the Bcrypt shared object file.
+After upgrading the Elixir / Erlang version, you may need to rebuild the Argon2, or Bcrypt, shared object file.
 To do so, run the following command (on Linux or Mac OS X):
 
-    (cd deps/comeonin && make clean && make)
+    (cd deps/argon2_elixir && make clean && make)
+
+If you are using version 3.2, or earlier, of Comeonin, replace `argon2_elixir` in the above
+command with `comeonin`.
 
 ## References / further information
 
