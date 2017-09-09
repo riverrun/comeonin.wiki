@@ -7,6 +7,9 @@ inside the docker image. To do this, add the following line to the docker file
 
     RUN cd deps/argon2_elixir && make clean && make
 
+If you are still using version 3.2, or a lower version, of Comeonin, replace
+`argon2_elixir` in the above command with `comeonin`.
+
 You might also need to add the `_build` and `deps` directories to your `.dockerignore` file.
 
 If you are using Vagrant, add the following line to your Vagrantfile:
