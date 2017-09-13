@@ -5,6 +5,11 @@ It also provides extensive documentation to help developers keep their apps secu
 Comeonin supports Argon2, Bcrypt and Pbkdf2 (sha512 and sha256).
 These are all supported as optional dependencies.
 
+## Version 4
+
+There have been some changes to Comeonin in version 4. For more details,
+see [this page](https://riverrun.github.io/projects/comeonin/2017/09/03/comeonin-v4.html).
+
 ## Installation
 
 First, you need to decide which algorithm to use (see the
