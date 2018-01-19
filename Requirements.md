@@ -56,6 +56,9 @@ and from which you will be able to run the commands `mix compile`, `mix deps.com
 and `mix test`. Note that the last argument on command above, i.e. "amd64" is required even if 
 your computer is Intel-based.
 
+You can also run the command from within your project folder with PowerShell, using
+`mix compile` right after should now work as expected.
+
 If the above method does not work, there are two other options, both of which use Visual Studio.
 
 The first, and most straightforward, option:
