@@ -10,6 +10,8 @@ inside the docker image. To do this, add the following line to the docker file
 
     RUN cd deps/argon2_elixir && make clean && make
 
+If you are using an Alpine image, you might need to install `make`, `gcc` and `libc-dev` in order to compile `bcrypt_elixir`. In order to do that, use `RUN apk add --no-cache make gcc libc-dev` in your Dockerfile
+
 You might also need to add the `_build` and `deps` directories to your `.dockerignore` file.
 
 If you are using Vagrant, add the following line to your Vagrantfile:
