@@ -1,4 +1,4 @@
-On this page, we provide links to information related to password hashing and password strength.
+This page provides links to further information related to password hashing and password strength.
 
 ## Password hashing
 
