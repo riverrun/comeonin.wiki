@@ -1,12 +1,8 @@
-# Choosing an algorithm
+Argon2 is currently considered to be the strongest password hashing function,
+and it is the one we recommend.
 
-The algorithms Argon2, Bcrypt and Pbkdf2 are currently considered to
-be the strongest password hashing functions.
-
-Argon2 is a lot newer, and this can be considered to be both an advantage
-and a disadvantage. On the one hand, Argon2 benefits from more recent
-research. On the other hand, Argon2 has not received the same amount
-of scrutiny that Bcrypt / Pbkdf2 has.
+Bcrypt and Pbkdf2 are viable alternatives, but they are less resistant, than Argon2,
+to attacks using GPUs or dedicated hardware.
 
 ## Argon2
 
