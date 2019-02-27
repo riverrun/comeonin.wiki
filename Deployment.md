@@ -6,7 +6,9 @@ Argon2_elixir and versions 1 and 2 of bcrypt_elixir use dirty schedulers. When d
 
 In order to use argon2_elixir or bcrypt_elixir in Docker, you will probably need to manually compile it in your Dockerfile. In order to do this on the Alpine image, you are going to need `make`, `gcc` and `libc-dev`. Add the following lines to your Dockerfile, right after RUN mix deps.get
 
+```
 RUN apk add --no-cache make gcc libc-dev
+```
 
 Also, remember to add your local `_build` and `deps` folders to .dockerignore.
 
