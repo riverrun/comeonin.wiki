@@ -38,8 +38,9 @@ If, when compiling Comeonin, you get an error which ends with `/bin/sh -- no suc
 ## Windows
 
 The easiest option is to install a recent version of
-[Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools)
-either manually or using [Chocolatey](https://chocolatey.org/) -
+[Visual C++ Build Tools](https://visualstudio.microsoft.com/downloads/)
+(All Downloads -> Tools for Visual Studio -> Build Tools
+for Visual Studio) either manually or using [Chocolatey](https://chocolatey.org/) -
 `choco install VisualCppBuildTools`.
 
 After installing Visual C++ Build Tools, look in the `Program Files (x86)`
