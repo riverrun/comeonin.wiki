@@ -36,6 +36,8 @@ end
 defp put_pass_hash(changeset), do: changeset
 ```
 
+For a more detailed example, see [this example app](https://github.com/riverrun/phauxth-example/blob/master/lib/forks_the_egg_sample/accounts/user.ex).
+
 The following is an example of calling `Argon2.check_pass` with no options
 (the `Accounts.get_by` function takes the user parameters [for example, email and password]
 as input and returns a user struct or nil):
@@ -47,3 +49,7 @@ def verify_user(%{"password" => password} = params) do
   |> Argon2.check_pass(password)
 end
 ```
+
+To see how you can use this function, see how the `Login.verify` function (which is very similar)
+is used in the create function in
+[this controller](https://github.com/riverrun/phauxth-example/blob/master/lib/forks_the_egg_sample_web/controllers/session_controller.ex).
