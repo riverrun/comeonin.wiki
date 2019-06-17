@@ -39,9 +39,8 @@ If, when compiling Comeonin, you get an error which ends with `/bin/sh -- no suc
 
 The easiest option is to install a recent version of
 [Visual C++ Build Tools](https://visualstudio.microsoft.com/downloads/)
-(All Downloads -> Tools for Visual Studio -> Build Tools
-for Visual Studio) either manually or using [Chocolatey](https://chocolatey.org/) -
-`choco install VisualCppBuildTools`.
+(on the downloads page, click on Other Tools and Frameworks, and then you will see
+the link for the C++ build tools).
 
 After installing Visual C++ Build Tools, look in the `Program Files (x86)`
 folder and search for `Microsoft Visual Studio`. Note down the full path
@@ -49,6 +48,17 @@ of the folder with the highest version number.
 
 Open the `run` command and type in the following command (make sure that
 the path and version number are correct):
+
+For Visual Studio 2019:
+
+Try looking for the vsdevcmd or vcvarsall.bat file, and then try one of the commands below
+(make sure that the path and version number are correct).
+
+For Visual Studio 2017:
+
+```cmd /K "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\vsdevcmd" -arch=x64```
+
+For Visual Studio 2015:
 
 ```cmd /K "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" amd64```
 
