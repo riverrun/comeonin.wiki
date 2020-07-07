@@ -1,7 +1,7 @@
 This is a guide on how you can update your app's hashing algorithm - from, for example, Bcrypt to Argon2,
 or vice versa.
 
-There are several different ways of handling this. More information can be found (https://www.michalspacek.com/upgrading-existing-password-hashes)[here] and (https://paragonie.com/blog/2016/02/how-safely-store-password-in-2016#legacy-hashes)[here].
+There are several different ways of handling this. More information can be found [here](https://www.michalspacek.com/upgrading-existing-password-hashes) and [here](https://paragonie.com/blog/2016/02/how-safely-store-password-in-2016#legacy-hashes).
 This guide will look at the updating the hash (stored in the database) upon successful login method.
 
 ## Updating the hash upon successful login
