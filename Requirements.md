@@ -10,7 +10,7 @@ You will need to install the C compiler and development tools. It is easier to i
 
 ### Ubuntu / Debian
 
-We recommend downloading Erlang from [erlang solutions](https://www.erlang-solutions.com/downloads/download-erlang-otp), as the version of Erlang in the Ubuntu repositories is usually quite old.
+We recommend downloading Erlang from [erlang solutions](https://www.erlang-solutions.com/downloads/), as the version of Erlang in the Ubuntu repositories is usually quite old.
 
 If you install Erlang from the Ubuntu repositories, you will need to install `erlang-dev` as well.
 
