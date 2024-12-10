@@ -30,7 +30,7 @@ Ecto changeset (`add_hash` returns a map in the form `%{password_hash: password_
 ```elixir
 defp put_pass_hash(%Ecto.Changeset{valid?: true, changes:
     %{password: password}} = changeset) do
-  change(changeset, Argon2.add_hash(password))
+  put_change(changeset, :password_hash, hash_pwd_salt(password))
 end
 
 defp put_pass_hash(changeset), do: changeset
@@ -44,9 +44,20 @@ as input and returns a user struct or nil):
 
 ```elixir
 def verify_user(%{"password" => password} = params) do
-  params
-  |> Accounts.get_by()
-  |> Argon2.check_pass(password)
+  user = Accounts.get_by(params)
+
+  cond do
+    is_nil(user) ->
+      # Emulate password hashing to avoid leaking the user does not exist
+      Argon2.no_user_verify()
+      :not_found
+
+    Argon2.verify_pass(password, user.password_hash) ->
+      :ok
+
+    true ->
+      :invalid_password
+  end 
 end
 ```
 
